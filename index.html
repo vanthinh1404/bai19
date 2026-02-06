@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TODO MATRIX5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+
+    <!-- CỘT TRÁI -->
+    <aside class="info">
+      <img src="anh.png" alt="Avatar" class="avatar" />
+      <h2>Nguyễn Văn Thịnh</h2>
+      <p>MSSV: 231A010994</p>
+    </aside>
+
+    <!-- CỘT PHẢI -->
+    <section class="board">
+
+      <form id="task-form">
+        <input type="text" id="task-name" placeholder="Tên công việc..." required />
+        <select id="priority">
+          <option value="1">1 - Quan trọng & Khẩn cấp</option>
+          <option value="2">2 - Quan trọng / Không khẩn cấp</option>
+          <option value="3">3 - Không quan trọng / Khẩn cấp</option>
+          <option value="4">4 - Không quan trọng / Không khẩn cấp</option>
+        </select>
+        <button type="submit">➕ Thêm</button>
+      </form>
+
+      <div class="matrix">
+        <div class="cell" id="p1"><h3>Q.Trọng & Khẩn cấp</h3></div>
+        <div class="cell" id="p2"><h3>Q.Trọng / Không khẩn</h3></div>
+        <div class="cell" id="p3"><h3>Không Q.Trọng / Khẩn</h3></div>
+        <div class="cell" id="p4"><h3>Không Q.Trọng / Không khẩn</h3></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
